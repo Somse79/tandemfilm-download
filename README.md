@@ -2,7 +2,7 @@
 
 Program til Windows, der klipper film fra tandemspring.
 
-**[Hent installationsfilen under den nyeste version](../../releases/latest)**. Vælg filen, der begynder med `Tandemfilm-installation`.
+**[Hent programmet](https://github.com/Somse79/tandemfilm-download/raw/main/Tandemfilm-installation.exe)**, og åbn filen. Den henter resten (cirka 365 MB) og installerer programmet, så computeren skal være på internettet.
 
 Windows viser måske en advarsel, fordi programmet ikke er signeret. Tryk på "Flere oplysninger" og derefter "Kør alligevel".
 
