@@ -11,3 +11,5 @@ Når programmet er installeret, henter det selv nye versioner, når der er inter
 ## Licenser
 
 Programmet bruger [FFmpeg](https://ffmpeg.org) 8.0, som er udgivet under GPL v3. Det er bygget af [gyan.dev](https://www.gyan.dev/ffmpeg/builds/), og kildekoden ligger på [github.com/FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg/tree/n8.0). Licensteksten følger med i programmets mappe `resources/bin`.
+
+Filen `Tandemfilm-tale-1.bin` er talemodellen, der finder ordet "tillykke" i slutinterviewet. Den bygger på [Whisper](https://github.com/openai/whisper) fra OpenAI og [ONNX Runtime](https://github.com/microsoft/onnxruntime) fra Microsoft, begge under MIT-licensen.
